@@ -1,25 +1,15 @@
-## 안녕하세요👋😊
-소개란은 차차 채워나가겠습니다
-벌여놓은 것들을 정리하고 연구 중인 것들로 채워나가려 합니다
+## 안녕하세요 👋
 
-## 🛠 Tech Stack
+Node/TypeScript 중심의 풀스택 개발자입니다.
+자체 서비스·플랫폼을 개발하며, 프론트엔드부터 API·DB까지 한 흐름으로 만드는 일을 좋아합니다.
+요즘은 AI를 개발 프로세스에 어떻게 녹이면 품질이 실제로 오르는지 실험하고 정리하고 있어요.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&style=flat-square)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&style=flat-square)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?logo=spring&style=flat-square)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&style=flat-square)
-<!--
-**SUHYUNSHIM/SUHYUNSHIM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 관심사
 
-Here are some ideas to get you started:
+- AI 활용 개발 프로세스: TDD·코드리뷰에 AI를 붙이는 워크플로 설계
+- 디자인 시스템과 재사용 가능한 프론트엔드 구조
+- 플랫폼·백엔드 설계와 운영 자동화
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+Node.js · TypeScript · React · Next.js · Spring · AWS · Docker
